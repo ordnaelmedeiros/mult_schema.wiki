@@ -1,4 +1,4 @@
 # Outro
-[Home](../#teste)
+[Home](../)
 
 Teste aqui
