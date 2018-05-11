@@ -1,4 +1,4 @@
 # Outro
-[Home](../)
+[Home](../wiki)
 
 Teste aqui
